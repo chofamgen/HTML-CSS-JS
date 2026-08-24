@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>/* Outer Main Container */
+.container {
+  width: 400px;
+  height: 600px;
+  border: 2px solid #000; /* Black outline matching the drawing */
+  padding: 20px;          /* Adds space from the container edges */
+  box-sizing: border-box; /* Ensures padding doesn't alter 400x600 size */
+  background-color: #f9f9f9; 
+}
+
+/* Top Inner Box */
+.top-box {
+  width: 260px;
+  height: 300px;
+  background-color: #4a90e2; /* Choose any color */
+  margin-bottom: 40px;       /* Creates the gap between the two boxes */
+  border: 2px solid #000;
+}
+
+/* Bottom Inner Box */
+.bottom-box {
+  width: 200px;
+  height: 100px;
+  background-color: #f5a623; /* Choose any color */
+  border: 2px solid #000;
+}
+</style>
+
+<div class="container">
+  <!-- Top Box (260px x 300px) -->
+  <div class="box top-box"></div>
+  
+  <!-- Bottom Box (200px x 100px) -->
+  <div class="box bottom-box"></div>
+</div>
+
+</body>
+</html>
