@@ -1,0 +1,44 @@
+html,body{
+            height: 2300px;
+            margin: 0px;
+            padding: 0px;
+            width:100%;
+            min-height: 100lvh;
+            background-color: rgb(102, 96, 94);
+            overflow: hidden;
+        }
+        /* .whiteBox{
+            background-color:white;
+            height:100px;
+            width:100px;
+            border: 1px solid rgb(49, 46, 46);
+
+
+        } */
+        header{
+            width:1080px;
+            height: 200px;
+            background-color: black;
+            margin: auto;       
+            margin-bottom: 20px;    
+        } 
+        nav{
+            width:1080px;
+            height: 120px;
+            background-color: green;
+            margin: auto;
+            margin-bottom: 20px;            
+        }
+        main{
+            width:1080px;
+            height: 400px;
+            background-color: red;     
+            margin: auto;  
+            margin-bottom: 20px;     
+        }
+        footer{
+            width:1080px;
+            height: 100px;
+            background-color: blue;  
+            margin: auto;   margin-bottom: 20px;       
+        } 
